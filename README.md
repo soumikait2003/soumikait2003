@@ -1,46 +1,160 @@
+# 👋 Hey, I'm Soumik Das!
 
-<header style="text-align: center; background-color: #f8f9fa; padding: 20px;">
-    <img src="https://i0.wp.com/www.sciencenews.org/wp-content/uploads/2023/04/040823_chatgpt_feat.gif" 
-         alt="banner" 
-         style="width: 100%; max-width: 800px;">
+### 📊 Data Analyst | SQL | Python | Power BI | Advanced Excel | Business Intelligence
 
-    
-</header>
+\<p align="center">   \<img src="[https://i0.wp.com/www.sciencenews.org/wp-content/uploads/2023/04/040823_chatgpt_feat.gif](https://i0.wp.com/www.sciencenews.org/wp-content/uploads/2023/04/040823_chatgpt_feat.gif)" width="100%" alt="Analytics Banner"/> \</p>
 
+\<p align="center">   \<a href="[https://github.com/soumikait2003](https://github.com/soumikait2003)">     \<img src="[https://komarev.com/ghpvc/?username=soumikait2003&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=soumikait2003\&label=PROFILE%20VIEWS\&color=0e75b6\&style=for-the-badge)" />   \</a> \</p>
 
-<h1 align="center">Hi 👋, I'm Soumik Das</h1>
-<h3 align="center">A passionate Data Engineer from India</h3>
+\<img align="right" alt="Data Analytics" width="350" src="[https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif](https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif)"/>
 
-<img align="right" alt="coding" width="400"  src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" >
+I'm a **Data Analyst at Tata Consultancy Services (TCS)** passionate about transforming complex datasets into actionable business insights.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=soumikait2003&label=Profile%20views&color=0e75b6&style=flat" alt="soumikait2003" /> </p>
+I specialize in **SQL, Python, Power BI, Excel, ETL workflows, and Business Intelligence**, with hands-on experience in enterprise operational analytics, KPI monitoring, customer churn analysis, and management reporting.
 
-<p align="left"> <a href="https://twitter.com/soumik_das89272" target="blank"><img src="https://img.shields.io/twitter/follow/soumik_das89272?logo=twitter&style=for-the-badge" alt="soumik_das89272" /></a> </p>
+I enjoy solving business problems through data, uncovering hidden patterns, building interactive dashboards, and turning analytical findings into meaningful decisions.
 
-- 🌱 I’m currently learning **Airflow, Machine Learning ,LLM**
+- 💼 Currently working as a **Data Analyst at TCS**
+- 📊 Experienced in **Enterprise Data Analytics & Business Intelligence**
+- 🔍 Analyzed **200+ monthly ServiceNow records**
+- 📈 Developed dashboards tracking **5+ operational KPIs**
+- 🎯 Supported **92% P1 SLA adherence**
+- 🧠 Exploring **Machine Learning, LLMs & Generative AI**
+- 🤝 Open to collaborating on **Data Analytics & BI projects**
+- 📫 Reach me: [**soumikdas.cv@gmail.com**](mailto\:soumikdas.cv@gmail.com)
+- 🌐 Portfolio: [GitHub Repositories](https://github.com/soumikait2003)
 
-- 👯 I’m looking to collaborate on **Data Engineering ,Data analysis projects**
+---
 
-- 🤝 I’m looking for help with **Data Engineering**
+## 💼 Professional Experience
 
-- 👨‍💻 All of my projects are available at [https://github.com/soumikait2003](https://github.com/soumikait2003)
+### 🏢 Tata Consultancy Services (TCS)
 
-- 📫 How to reach me **soumikjanka@gmail.com**
+**Data Analyst | February 2026 – Present**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/soumik_das89272" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="soumik_das89272" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/soumikdas1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="soumikdas1" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/soumikjanka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="soumikjanka" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/soumik_ait2003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="soumik_ait2003" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/soumikdas2003" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="soumikdas2003" height="30" width="40" /></a>
-</p>
+📍 Bengaluru, Karnataka, India
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+- Engineered **ETL and data integration workflows** to extract, clean, transform, and consolidate operational datasets, establishing structured reporting processes for business intelligence and performance analytics.
+- Designed **Power BI data models and interactive dashboards** using Power Query, DAX, and KPI frameworks to monitor 5+ operational metrics, including SLA compliance, incident aging, ticket volumes, and breach trends.
+- Executed advanced **SQL analysis** across 200+ monthly ServiceNow records using joins, aggregations, and analytical queries to uncover recurring incidents, operational bottlenecks, and SLA performance trends.
+- Owned **weekly and monthly management reporting (MSR/WSR)**, translating operational datasets into actionable business intelligence and insights while supporting **92% P1 SLA adherence against a 15-minute response target**.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=soumikait2003&show_icons=true&locale=en&layout=compact" alt="soumikait2003" /></p>
+### 🏢 Emdee Digitronics
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=soumikait2003&show_icons=true&locale=en" alt="soumikait2003" /></p>
+**Data Analyst | November 2023 – January 2024**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=soumikait2003&" alt="soumikait2003" /></p>
+📍 Kolkata, West Bengal, India
+
+- Performed **data cleaning, transformation, and preprocessing** using Python and SQL to improve data quality and prepare datasets for analysis.
+- Conducted **Exploratory Data Analysis (EDA)** and SQL-based querying to identify patterns, investigate trends, and generate actionable business insights.
+
+---
+
+## 🚀 Featured Data Analytics Projects
+
+### 📊 OTT Customer Churn & Revenue Intelligence Analysis
+
+**Tech Stack:** SQL | Python | Pandas | EDA
+
+- Developed an end-to-end **customer churn analytics pipeline**, integrating 3 relational tables using SQL and Python.
+- Performed data extraction, cleaning, feature engineering, and exploratory analysis across **20+ KPIs**.
+- Identified **28.6% overall customer churn** and a **6.7× churn gap** between monthly (55.6%) and annual (8.3%) subscribers.
+- Quantified **$73.94 in monthly MRR leakage** and **2,047 in CLTV erosion** across at-risk customer segments.
+- Analyzed subscription plans, customer tenure, churn scores, and support interactions to identify high-risk customer segments and develop targeted retention recommendations.
+
+### 🔍 Gitlytics – Data-Driven Analytics
+
+**Tech Stack:** Python | Flask | React | PostgreSQL | Docker
+
+- Worked on an end-to-end analytics solution involving relational data integration and business-focused analytical insights.
+- Applied SQL and Python-based data processing concepts, including extraction, transformation, and exploratory analysis.
+- Focused on identifying customer behavior patterns and translating analytical findings into actionable insights.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming & Query Languages
+
+\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/> \</p>
+
+### Business Intelligence & Data Visualization
+
+\<p> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Advanced_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/DAX-F2C811?style=for-the-badge](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Power_Query-217346?style=for-the-badge](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge)"/> \</p>
+
+### Python Libraries & Analytics
+
+\<p> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/> \</p>
+
+### Databases & Data Warehousing
+
+\<p> \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge\&logo=googlebigquery\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)"/> \</p>
+
+### Data Analytics & Business Intelligence
+
+- Exploratory Data Analysis (EDA)
+- Data Cleaning & Transformation
+- ETL Pipelines & Data Integration
+- Statistical Analysis & A/B Testing
+- Customer Segmentation & Cohort Analysis
+- Churn & Retention Analysis
+- KPI Monitoring & Performance Reporting
+- Root Cause & Trend Analysis
+- Data Modeling & Star Schema
+- Dashboard Development & Business Reporting
+
+### Tools & Technologies
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,docker,aws,gcp,linux,flask,react](https://skillicons.dev/icons?i=git,github,docker,aws,gcp,linux,flask,react)"/> \</p>
+
+**Additional Tools:** ServiceNow | Jupyter Notebook | Claude | Generative AI | Prompt Engineering
+
+---
+
+## 🎓 Education
+
+### Dr. Ambedkar Institute of Technology
+
+**Bachelor of Engineering – Computer Science**
+
+📅 November 2021 – April 2025
+
+\<kbd>CGPA: 9.08 / 10\</kbd>
+
+---
+
+## 🏆 Certifications & Achievements
+
+- 🥇 **Claude Certified Developer – Foundations:** Certified in Claude development fundamentals.
+- 🏅 **TCS AI Friday Hackathon:** Received Special Mention for rapid prototyping and practical AI problem-solving.
+- 🎓 **Academic Excellence:** Secured a position in the top 1% of the Computer Science department.
+- 📄 **IEEE Research Publication:** Co-authored and published an IEEE research paper on an IoT-based model.
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center"> \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=soumikait2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=soumikait2003\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/> \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=soumikait2003&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=soumikait2003\&layout=compact\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+\<p align="center"> \<img width="80%" src="[https://github-readme-streak-stats.herokuapp.com/?user=soumikait2003&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=soumikait2003\&theme=tokyonight\&hide_border=true)"/> \</p>
+
+---
+
+## 🤝 Let's Connect & Collaborate!
+
+\<p align="left">
+\<a href="[https://linkedin.com/in/soumikdas1](https://linkedin.com/in/soumikdas1)" target="\_blank">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>
+\</a>
+\<a href="[https://github.com/soumikait2003](https://github.com/soumikait2003)" target="\_blank">
+\<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)"/>
+\</a>
+\<a href="mailto\:soumikdas.cv\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
+\</a>
+\</p>
+
+**"Turning raw data into meaningful insights, and insights into impactful decisions."**
+
+⭐ If you find my projects interesting, don't forget to star the repositories!
+
